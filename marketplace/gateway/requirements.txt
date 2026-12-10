@@ -10,7 +10,7 @@ caio==0.12.10
 certifi==2026.11.20
 cffi==2.1.1
 click==8.5.1
-cryptography==50.0.2
+cryptography==51.0.1
 cyclopts==5.5.3
 dnspython==2.9.2
 docstring-parser==0.18.0
